@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOWON</title>
+  <link rel="stylesheet" href="myStyle.css" />
+</head>
+<body>
+
+  <!-- 상단 바 -->
+  <header class="top-bar">
+    <a href="index.html" class="logo">SOWON</a>
+    <link rel="icon" href="favicon.ico" sizes="32x32">
+  </header>
+
+  <!-- 메인 영역 -->
+  <main class="home-container">
+    
+    <!-- 상단 캐릭터 + 말풍선 -->
+    <section class="hero-section">
+      <img src="img/메인1.png" alt="메인이미지" class="hero-img" />
+      
+      <!-- 👇 이 div 안에 말풍선 img와 span이 같이 있어야 합니다! -->
+      <div class="bubble-wrap">
+        <picture>
+          <source media="(max-width: 768px)" srcset="img/말풍선_모바일4.png" />
+          <img src="img/말풍선1.png" alt="말풍선" class="bubble-img" />
+        </picture>
+        <span class="bubble-text">WELCOME!</span>
+      </div>
+    </section>
+
+    <!-- 클릭하면 다른 페이지로 넘어가는 아이콘 메뉴 -->
+    <nav class="menu-grid">
+      <a href="about.html" class="menu-item">
+        <img src="img/자기소개.png" alt="About Me" />
+        <span>About Me</span>
+      </a>
+
+      <a href="work.html" class="menu-item">
+        <img src="img/작업.png" alt="Work" />
+        <span>Work</span>
+      </a>
+
+      <a href="favorites.html" class="menu-item">
+        <img src="img/좋아.png" alt="Favorites" />
+        <span>Favorites</span>
+      </a>
+    </nav>
+
+  </main>
+
+  <!-- 하단 푸터 -->
+  <footer class="site-footer">
+    <p>
+      Contact: <a href="mailto:your-email@example.com">sowin251@naver.com</a>
+      &nbsp;|&nbsp; Designed &amp; Developed by SOWON (김소원)
+      &nbsp;|&nbsp; © 2026 SOWON. All rights reserved.
+    </p>
+  </footer>
+
+
+
+  <!-- 오른쪽 아래 강아지 메뉴바 + 말풍선 이미지 -->
+  <div class="dog-menu-wrap">
+    <!-- 말풍선 창 (평소엔 숨김) -->
+    <div class="dog-bubble" id="dogBubble">
+      <img src="img/메뉴 말풍선.png" alt="메뉴 말풍선" class="dog-bubble-bg" />
+      
+      <!-- 말풍선 이미지 위에 올라가는 메뉴 3개 -->
+      <div class="dog-bubble-links">
+        <a href="about.html" class="dog-menu-item">
+          <img src="img/자기소개.png" alt="About Me" />
+          <span>About Me</span>
+        </a>
+        <a href="work.html" class="dog-menu-item">
+          <img src="img/작업.png" alt="Work" />
+          <span>Work</span>
+        </a>
+        <a href="favorites.html" class="dog-menu-item">
+          <img src="img/좋아.png" alt="Favorites" />
+          <span>Favorites</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- 클릭할 강아지 아이콘 -->
+    <img src="img/메뉴바 아이콘.png" alt="메뉴 아이콘" class="bottom-icon" id="dogIcon" onclick="toggleDogMenu()" />
+  </div>
+
+  <script>
+    function toggleDogMenu() {
+      const bubble = document.getElementById("dogBubble");
+      const dogIcon = document.getElementById("dogIcon");
+
+      bubble.classList.toggle("open");
+
+      if (bubble.classList.contains("open")) {
+        dogIcon.src = "img/메뉴바 아이콘2.png"; // 메뉴 열렸을 때 (눈 뜬 강아지)
+      } else {
+        dogIcon.src = "img/메뉴바 아이콘.png";  // 메뉴 닫혔을 때 (자는 강아지)
+      }
+    }
+  </script>
+
+</body>
+</html>

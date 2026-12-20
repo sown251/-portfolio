@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WORK DETAIL - SOWON</title>
+  <link rel="stylesheet" href="myStyle.css" />
+</head>
+<body>
+
+  <!-- 상단 고정 바 -->
+  <header class="top-bar">
+    <a href="index.html" class="logo">SOWON</a>
+    <link rel="icon" href="favicon.ico" sizes="32x32">
+
+  </header>
+
+  <!-- 상세 페이지 메인 영역 (3단 그리드와 같은 960px 폭) -->
+  <main class="works-page">
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px;">
+      <h1 class="works-title" id="detailTitle" style="margin-bottom: 0; text-align: left;"></h1>
+      <a href="work.html" style="font-size: 28px; font-weight: bold; text-decoration: none; color: #111;">← 목록으로</a>
+    </div>
+
+    <div class="work-modal-images" id="detailImages"></div>
+  </main>
+
+  <!-- 하단 푸터 -->
+  <footer class="site-footer">
+    <p>
+      Contact: <a href="mailto:your-email@example.com">sowin251@naver.com</a>
+      &nbsp;|&nbsp; Designed &amp; Developed by SOWON (김소원)
+      &nbsp;|&nbsp; © 2026 SOWON. All rights reserved.
+    </p>
+  </footer>
+
+  <!-- 오른쪽 아래 강아지 메뉴바 -->
+  <div class="dog-menu-wrap">
+    <div class="dog-bubble" id="dogBubble">
+      <img src="img/메뉴 말풍선.png" alt="메뉴 말풍선" class="dog-bubble-bg" />
+      <div class="dog-bubble-links">
+        <a href="about.html" class="dog-menu-item">
+          <img src="img/자기소개.png" alt="About Me" />
+          <span>About Me</span>
+        </a>
+        <a href="work.html" class="dog-menu-item">
+          <img src="img/작업.png" alt="Works" />
+          <span>Works</span>
+        </a>
+        <a href="favorites.html" class="dog-menu-item">
+          <img src="img/좋아.png" alt="Favorites" />
+          <span>Favorites</span>
+        </a>
+      </div>
+    </div>
+    <img src="img/메뉴바 아이콘.png" alt="메뉴 아이콘" class="bottom-icon" id="dogIcon" onclick="toggleDogMenu()" />
+  </div>
+
+  <script>
+    function toggleDogMenu() {
+      const bubble = document.getElementById("dogBubble");
+      const dogIcon = document.getElementById("dogIcon");
+      bubble.classList.toggle("open");
+      dogIcon.src = bubble.classList.contains("open")
+        ? "img/메뉴바 아이콘2.png"
+        : "img/메뉴바 아이콘.png";
+    }
+
+    // 작업물별 제목과 이미지/영상 목록
+    const worksData = {
+      // === 2024 ===
+      logo1: {
+        title: "이름 로고 1",
+        images: [
+          "img/work/2024/기디 이름 로고(화이트).png",
+          "img/work/2024/2.png",
+          "img/work/2024/3.png"
+        ]
+      },
+      logo2: {
+        title: "이름 로고 2",
+        images: [
+          "img/work/2024/기디 이름 로고 2.png",
+          "img/work/2024/4.png",
+          "img/work/2024/5.png"
+        ]
+      },
+      basic24: {
+        title: "기초디자인",
+        images: [
+          "img/work/2024/기초디자인 happy24_대지 1.jpg",
+          "img/work/2024/기조디자인 happy24 2 1_대지 1.jpg",
+          "img/work/2024/기초디자인 happy24 3_대지 1.jpg",
+          "img/work/2024/기조디자인 happy24 2.jpg"
+        ]
+      },
+      char24: {
+        title: "캐릭터 일러스트",
+        images: ["img/work/2024/대지 1@3x.png"]
+      },
+      dancehall: {
+        title: "댄스홀 로고 목업",
+        images: [
+          "img/work/2024/댄스홀(스케이트보드).png",
+          "img/work/2024/댄스홀(향수).png"
+        ]
+      },
+      book24: {
+        title: "책 표지 디자인",
+        images: [
+          "img/work/2024/앞표지.png",
+          "img/work/2024/뒷표지.png"
+        ]
+      },
+      magazine24: {
+        title: "잡지 디자인",
+        images: [
+          "img/work/2024/잡지2.jpg",
+          "img/work/2024/잡지3.jpg",
+          "img/work/2024/잡지4.jpg",
+          "img/work/2024/잡지5.jpg",
+          "img/work/2024/잡지6.jpg",
+          "img/work/2024/잡지7.jpg"
+        ]
+      },
+      banana: {
+        title: "바나나 스무디 광고 포스터",
+        images: ["img/work/2024/바나나 스무디 광고 포스터3.png"]
+      },
+      akmu: {
+        title: "악동뮤지션 포스터",
+        images: ["img/work/2024/컴그기 인물 포스터(2024820029 김소원).png"]
+      },
+      geo24: {
+        title: "기하학 디자인 목업",
+        images: ["img/work/2024/컬러 목업.png"]
+      },
+
+      // === 2025 ===
+      self25: {
+        title: "자화상 자기소개서",
+        images: ["img/work/2025/최종 완성본.png"]
+      },
+      wish: {
+        title: "소원",
+        images: ["img/work/2025/wish.png"]
+      },
+      club25: {
+        title: "동아리 홍보 포스터",
+        images: ["img/work/2025/동아리 홍보 포스터 2학기.png"]
+      },
+      french: {
+        title: "프렌치 불독 소개 포스터",
+        images: ["img/work/2025/미디 최종안.png"]
+      },
+      typo25: {
+        title: "타이포 형태연구",
+        images: [
+          "img/work/2025/형태연구2(10).png",
+          "img/work/2025/형태연구 포스터.png",
+          "img/work/2025/형태연구2(3).png",
+          "img/work/2025/형태연구2(5).png",
+          "img/work/2025/형태연구2(1).png",
+          "img/work/2025/형태연구2(6).png"
+        ]
+      },
+      diary25: {
+        title: "행복다이어리 내지 디자인",
+        images: [
+          "img/work/2025/행복다이어리 내지2_대지 1.jpg",
+          "img/work/2025/행복다이어리 내지2-1_대지 1.jpg",
+          "img/work/2025/행복다이어리 내지_대지 1.jpg"
+        ]
+      },
+      jogu: {
+        title: "반려동물 포스터",
+        images: ["img/work/2025/조구 포스터.png"]
+      },
+      boss: {
+        title: "게임 보스 캐릭터 도트 디자인",
+        images: [
+          "img/work/2025/보스-모션2-앞.gif",
+          "img/work/2025/모션3.png",
+          "img/work/2025/모션4.png",
+          "img/work/2025/보스 죽는 모션 스프라이트.png",
+          "img/work/2025/앞 스프라이트.png"
+        ]
+      },
+      hero: {
+        title: "게임 주인공 캐릭터 도트 디자인",
+        images: [
+          "img/work/2025/앞 뒤.png",
+          "img/work/2025/옆.png",
+          "img/work/2025/주인공 죽는 모션 모음.png"
+        ]
+      },
+      weapon: {
+        title: "게임 무기 디자인",
+        images: [
+          "img/work/2025/총 스프라이트.png"
+        ]
+      },
+      dotstudy: {
+        title: "도트 디자인 스터디 작업물",
+        images: ["img/work/2025/마지막과제.gif"]
+      },
+      baetnorae: {
+        title: "뱃노래 타이포 디자인",
+        images: [
+          "img/work/2025/최종1.png",
+          "img/work/2025/최종2.png"
+        ]
+      },
+      midnight: {
+        title: "미드나잇 라이브러리 책 표지 디자인",
+        images: [
+          "img/work/2025/본문 제본-1.png",
+          "img/work/2025/북커버 목업1.png",
+          "img/work/2025/북커버 목업2.png"
+        ]
+      },
+      threeD: {
+        title: "캐릭터 디자인",
+        images: ["img/work/2025/3d과제2수정 (1).png"]
+      },
+
+      // === 2026 ===
+      popup26: {
+        title: "팝업북 디자인",
+        images: [
+          "img/work/2026/최종시안 도면 뽑을거.png",
+          "img/work/2026/시안 찐최종 도면 뽑을거.png",
+          "img/work/2026/찐시안1.png",
+          "img/work/2026/Artboard 1 사본.png"
+        ]
+      },
+      boneco: {
+        title: "보네코 라벨 디자인",
+        images: ["img/work/2026/찐 중간 라벨 목업@3x.png"]
+      },
+      monami_video: {
+        title: "모나미 알리에 브랜드 디자인 홍보영상",
+        images: [
+          "img/work/2026/모나미 아리에 홍보 영상.mp4"
+        ]
+      },
+      monami_pen: {
+        title: "모나미 알리에 펜 패키지",
+        images: ["img/work/2026/펜 패키지.png"]
+      }
+    };
+
+    // URL에서 id 읽기
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get("id");
+    const work = worksData[id];
+
+    const detailTitle = document.getElementById("detailTitle");
+    const detailImages = document.getElementById("detailImages");
+
+    if (work) {
+      detailTitle.textContent = work.title;
+      work.images.forEach((src) => {
+        if (/\.(mp4|mov|webm)$/i.test(src)) {
+          const video = document.createElement("video");
+          video.src = src;
+          video.autoplay = true;      // 자동 재생
+          video.muted = true;         // 자동 재생을 위한 기본 음소거
+          video.loop = true;          // 무한 반복
+          video.playsInline = true;   // 모바일에서 전체화면 안 되고 바로 재생
+          video.style.width = "auto";
+          video.style.maxWidth = "100%";
+          video.style.maxHeight = "75vh";
+          video.style.display = "block";
+          video.style.margin = "0 auto";
+          detailImages.appendChild(video);
+        } else {
+          const img = document.createElement("img");
+          img.src = src;
+          img.alt = work.title;
+          detailImages.appendChild(img);
+        }
+      });
+    } else {
+      detailTitle.textContent = "WORK";
+    }
+  </script>
+
+</body>
+</html>

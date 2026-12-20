@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Me - SOWON</title>
+  <link rel="stylesheet" href="myStyle.css" />
+</head>
+<body>
+
+  <!-- 상단 고정 바 -->
+  <header class="top-bar">
+    <a href="index.html" class="logo">SOWON</a>
+    <link rel="icon" href="favicon.ico" sizes="32x32">
+  </header>
+
+  <!-- About Me 메인 영역 -->
+  <main class="about-page">
+    <h1 class="about-title">About Me</h1>
+
+    <div class="about-layout">
+      <div class="about-bubbles">
+        <!-- 왼쪽: 말풍선 이미지 1장 + 글 3개 -->
+        <div class="about-col left">
+          <div class="about-bubble-wrap">
+            <img src="img/자소 말풍선 왼.png" alt="왼쪽 말풍선" class="about-bubble-img" />
+
+            <!-- 위쪽 말풍선 글 -->
+            <div class="about-bubble-text bubble-top">
+              <h3>기본 정보</h3>
+              <p>김소원, 밝을 소에 근원 원. 
+2005년 2월 1일 생으로 남양주시에서
+태어나 현재 한경대학교에 재학 중이다.</p>
+            </div>
+
+            <!-- 가운데 말풍선 글 -->
+            <div class="about-bubble-text bubble-mid">
+              <h3>반려동물</h3>
+              <p>5살에 처음으로 강아지와 고양이를 키우고, 그 이후에도 강아지 2마리를 더 키우게 되었다. 가족들 모두 강아지를 좋아하여 어렸을 적 부터 동물과 같이 지내는 경험을 많이 해보았다.</p>
+            </div>
+
+            <!-- 아래쪽 말풍선 글 -->
+            <div class="about-bubble-text bubble-bot">
+              <h3>작업 방향성</h3>
+              <p>아기자기한 2D 그림을 그리는 걸 가장
+좋아하고 많이 해보았다. 고등학생 때는 인스타에서 만화를 꽤 오랫동안 그려서 업로드 하였다.대학에 들어와서 3D 툴을 배우고, 3D 작업도 흥미를 가지고 있다.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 오른쪽: 말풍선 이미지 1장 + 글 3개 -->
+        <div class="about-col right">
+          <div class="about-bubble-wrap">
+            <img src="img/자소 말풍선 오.png" alt="오른쪽 말풍선" class="about-bubble-img" />
+
+            <!-- 위쪽 말풍선 글 -->
+            <div class="about-bubble-text bubble-top">
+              <h3>성격</h3>
+              <p>MBTI는 INFP로 혼자만의 시간을 갖는 것도 좋아하지만 요즘들어 사람 많은 곳에서 즐겁게 노는 것도 좋아한다. 싸움을 매우 싫어해서 언성을 최대한 높이지
+않고, 대화로 문제를 해결하기를 원한다.</p>
+            </div>
+
+            <!-- 가운데 말풍선 글 -->
+            <div class="about-bubble-text bubble-mid">
+              <h3>학교생활</h3>
+              <p>초, 중, 고등학교 같은 동네의 일반고를
+나왔다. 어렸을 적 부터 그림 그리기를
+좋아해 취미로 계속 그리다가 만화 입시를 시작 .하지만 개인 사정으로 입시를 그만두고 성적으로 한경대 디자인과에 입학하였다.</p>
+            </div>
+
+            <!-- 아래쪽 말풍선 글 -->
+            <div class="about-bubble-text bubble-bot">
+              <h3>미래에는...</h3>
+              <p>미래에는 다양한 나라를 돌아다니면서
+풍경 드로잉을 그리고, 그 경험과 그림을 책으로 출판해보고 싶다. 또한 나만의 캐릭터 IP로 만화책을 만들고 유명 브랜드와 콜라보를 해보고 싶다는 소망을 가지고 있다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 가운데 전신 캐릭터 -->
+      <div class="about-center">
+        <img src="img/자소  메인.png" alt="소원 전신" class="about-character" />
+      </div>
+    </div>
+  </main>
+
+  <!-- 하단 푸터 -->
+  <footer class="site-footer">
+    <p>
+      Contact: <a href="mailto:your-email@example.com">sowin251@naver.com</a>
+      &nbsp;|&nbsp; Designed &amp; Developed by SOWON (김소원)
+      &nbsp;|&nbsp; © 2026 SOWON. All rights reserved.
+    </p>
+  </footer>
+
+  <!-- 오른쪽 아래 강아지 메뉴바 + 말풍선 이미지 -->
+  <div class="dog-menu-wrap">
+    <!-- 말풍선 창 (평소엔 숨김) -->
+    <div class="dog-bubble" id="dogBubble">
+      <img src="img/메뉴 말풍선.png" alt="메뉴 말풍선" class="dog-bubble-bg" />
+      
+      <!-- 말풍선 이미지 위에 올라가는 메뉴 3개 -->
+      <div class="dog-bubble-links">
+        <a href="about.html" class="dog-menu-item">
+          <img src="img/자기소개.png" alt="About Me" />
+          <span>About Me</span>
+        </a>
+        <a href="work.html" class="dog-menu-item">
+          <img src="img/작업.png" alt="Works" />
+          <span>Works</span>
+        </a>
+        <a href="favorites.html" class="dog-menu-item">
+          <img src="img/좋아.png" alt="Favorites" />
+          <span>Favorites</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- 클릭할 강아지 아이콘 -->
+    <img src="img/메뉴바 아이콘.png" alt="메뉴 아이콘" class="bottom-icon" id="dogIcon" onclick="toggleDogMenu()" />
+  </div>
+
+  <script>
+    function toggleDogMenu() {
+      const bubble = document.getElementById("dogBubble");
+      const dogIcon = document.getElementById("dogIcon");
+
+      bubble.classList.toggle("open");
+
+      if (bubble.classList.contains("open")) {
+        dogIcon.src = "img/메뉴바 아이콘2.png"; // 메뉴 열렸을 때 (눈 뜬 강아지)
+      } else {
+        dogIcon.src = "img/메뉴바 아이콘.png";  // 메뉴 닫혔을 때 (자는 강아지)
+      }
+    }
+  </script>
+</body>
+</html>
